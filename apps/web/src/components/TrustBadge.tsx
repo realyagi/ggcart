@@ -19,7 +19,7 @@ const TRUST_META: Record<
 > = {
   official: {
     label: 'Official',
-    description: 'Open Design official',
+    description: 'GGCART official',
   },
   trusted: {
     label: 'Trusted',

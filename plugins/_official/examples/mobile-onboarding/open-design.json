@@ -47,10 +47,10 @@
   },
   "license": "MIT",
   "author": {
-    "name": "Open Design",
-    "url": "https://github.com/nexu-io"
+    "name": "GGCART",
+    "url": "https://github.com/realyagi"
   },
-  "homepage": "https://github.com/nexu-io/open-design/tree/main/plugins/_official/examples/mobile-onboarding",
+  "homepage": "https://github.com/realyagi/tree/main/plugins/_official/examples/mobile-onboarding",
   "tags": [
     "example",
     "first-party",

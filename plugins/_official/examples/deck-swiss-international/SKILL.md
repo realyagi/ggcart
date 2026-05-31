@@ -24,7 +24,7 @@ od:
   surface: web
   scenario: marketing
   featured: 0.001
-  upstream: "https://github.com/nexu-io/html-anything"
+  upstream: "https://github.com/realyagi/html-anything"
   preview:
     type: html
     entry: index.html

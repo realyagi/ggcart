@@ -1,5 +1,5 @@
 /*
- * Open Design — Atelier Zero landing page.
+ * GGCART — Atelier Zero landing page.
  *
  * Mirrors `design-templates/open-design-landing/example.html` 1:1. When the canonical
  * example.html changes, mirror the diff here and into `app/globals.css`.
@@ -83,7 +83,7 @@ const NBSP = '\u00A0';
 // string (e.g. `v0.3.0`), never any surrounding label or punctuation. The
 // inline enhancement script in `app/pages/index.astro` assigns `textContent`
 // on each slot, so any extra text inside the wrapper would be clobbered.
-const REPO = 'https://github.com/nexu-io/open-design';
+const REPO = 'https://github.com/realyagi';
 const REPO_RELEASES = `${REPO}/releases`;
 const REPO_ISSUES = `${REPO}/issues`;
 const REPO_CONTRIBUTORS = `${REPO}/graphs/contributors`;
@@ -91,7 +91,7 @@ const REPO_DAEMON = `${REPO}/tree/main/apps/daemon`;
 const REPO_SKILLS = `${REPO}/tree/main/skills`;
 const REPO_DESIGN_SYSTEMS = `${REPO}/tree/main/design-systems`;
 const REPO_DOCS = `${REPO}#readme`;
-const DISCORD = 'https://discord.gg/9ptkbbqRu';
+const DISCORD = 'https://discord.gg/TEY4VCwM4k';
 
 // Lineage / inspiration projects — make every brand mention clickable.
 const LINEAGE = {
@@ -383,7 +383,7 @@ export default function Page({
               <span className='annot annot-br'>
                 {home.hero.composedIn}
                 {NBSP}
-                <span style={{ color: 'var(--coral)' }}>Open Design</span>
+                <span style={{ color: 'var(--coral)' }}>GGCART</span>
               </span>
               <img
                 src={heroImage}
@@ -1192,7 +1192,7 @@ export default function Page({
                 {home.faqSection.label} <span className='ix'>· Nº 06.5</span>
               </span>
               <h2 className='display'>
-                {home.faqSection.titlePrefix} <em>Open Design</em>,{' '}
+                {home.faqSection.titlePrefix} <em>GGCART</em>,{' '}
                 <em>OpenDesign</em>, {home.faqSection.titleMiddle}{' '}
                 <em>{home.faqSection.titleSuffix}</em>
                 <span className='dot'>.</span>
@@ -1283,7 +1283,7 @@ export default function Page({
                   <span className='brand-mark'>
                     <img src='/logo.webp' alt='' width={44} height={44} />
                   </span>
-                  <span className='brand-name'>Open Design</span>
+                  <span className='brand-name'>GGCART</span>
                 </a>
                 <p style={{ marginTop: 18 }}>
                   {home.footer.summary}
@@ -1345,7 +1345,7 @@ export default function Page({
                   {/*
                    * Sister product: HTML Anything is the agent-driven HTML
                    * editor from the same team. Listed here as a peer to the
-                   * Open Design library facets so the home delivers a real
+                   * GGCART library facets so the home delivers a real
                    * inline anchor link to /html-anything/ — nav-only entries
                    * (the Product dropdown) carry less SEO weight than a body
                    * anchor in a discoverable section like the footer. The

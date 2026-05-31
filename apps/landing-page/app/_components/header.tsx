@@ -19,10 +19,10 @@ import {
   type LandingLocaleCode,
 } from '../i18n';
 
-const REPO = 'https://github.com/nexu-io/open-design';
+const REPO = 'https://github.com/realyagi';
 const REPO_RELEASES = `${REPO}/releases`;
-const DISCORD = 'https://discord.gg/9ptkbbqRu';
-const X_TWITTER = 'https://x.com/nexudotio';
+const DISCORD = 'https://discord.gg/TEY4VCwM4k';
+const X_TWITTER = 'https://x.com/realyagi';
 
 const ext = {
   target: '_blank',
@@ -95,7 +95,7 @@ export function Header({
           <span className='brand-mark'>
             <img src='/logo.webp' alt='' width={44} height={44} />
           </span>
-          <span className='brand-name'>Open Design</span>
+          <span className='brand-name'>GGCART</span>
         </a>
         {/*
           Mobile / tablet hamburger. Hidden by CSS at ≥1100px (the desktop
@@ -118,7 +118,7 @@ export function Header({
           <ul className='nav-links'>
             <li className='has-dropdown'>
               {/*
-                Product menu — top-level group exposing the Open Design family.
+                Product menu — top-level group exposing the GGCART family.
                 CSS-only dropdown via :hover / :focus-within (no JS), so this
                 still renders correctly under static export with no React
                 runtime on the client. The trigger is a focusable <a> rather
@@ -288,7 +288,7 @@ export function Header({
           <a
             className='nav-icon'
             href={DISCORD}
-            aria-label='Join Open Design on Discord'
+            aria-label='Join GGCART on Discord'
             title='Discord'
             {...ext}
           >
@@ -299,7 +299,7 @@ export function Header({
           <a
             className='nav-icon'
             href={X_TWITTER}
-            aria-label='Follow Open Design on X'
+            aria-label='Follow GGCART on X'
             title='X / Twitter'
             {...ext}
           >

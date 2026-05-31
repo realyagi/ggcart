@@ -3,7 +3,7 @@
 // the in-app Plugins home displays. Authoritative source of truth for
 // the marketing site's `/plugins/...` routes; mirroring it keeps the
 // landing-page counts in lockstep with what visitors see when they
-// open Open Design.
+// open GGCART.
 //
 // Why a parallel loader instead of extending `catalog.ts`:
 //   - Catalog reads SKILL.md frontmatter through Astro Content
@@ -245,7 +245,7 @@ export function resolveBundledDescription(
 }
 
 function REPO_FOR_BUCKET(bucket: BundledBucket): string {
-  return `https://github.com/nexu-io/open-design/tree/main/plugins/_official/${bucket}`;
+  return `https://github.com/realyagi/tree/main/plugins/_official/${bucket}`;
 }
 
 const PREVIEW_OUT_CANDIDATES = [
@@ -445,7 +445,7 @@ export function getDetailPlugins(): ReadonlyArray<BundledPluginRecord> {
         slug: name,
         bucket: 'community',
         routeId: `community/${name}`,
-        sourceUrl: `https://github.com/nexu-io/open-design/tree/main/plugins/community/${name}`,
+        sourceUrl: `https://github.com/realyagi/tree/main/plugins/community/${name}`,
       });
       if (record) out.push(record);
     }

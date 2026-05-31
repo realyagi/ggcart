@@ -369,7 +369,7 @@ winDescribe('packaged windows runtime smoke', () => {
       expect(basename(install.startMenuShortcutPath)).toBe(`${installIdentity.displayName}.lnk`);
       expect(install.registryEntries.length).toBeGreaterThan(0);
       expect(JSON.stringify(install.registryEntries)).toContain(installIdentity.displayName);
-      expect(JSON.stringify(install.registryEntries)).toContain(`Open Design-${installIdentity.namespaceToken}`);
+      expect(JSON.stringify(install.registryEntries)).toContain(`GGCART-${installIdentity.namespaceToken}`);
       expect(install.installPayload.fileCount).toBeGreaterThan(0);
       expect(install.installPayload.totalBytes).toBeGreaterThan(0);
       expect(install.installPayload.topLevel.length).toBeGreaterThan(0);
@@ -816,7 +816,7 @@ async function runRealUpdateInstallerAcceptance(options: {
   expect(matchingEntries.length).toBe(1);
   const entry = matchingEntries[0];
   if (entry == null) throw new Error(`expected one registry entry for ${installIdentity.displayName}`);
-  expect(entry.keyPath).toContain(`Open Design-${installIdentity.namespaceToken}`);
+  expect(entry.keyPath).toContain(`GGCART-${installIdentity.namespaceToken}`);
   expect(entry.displayVersion).toBe(downloaded.update?.availableVersion);
   await options.startDesktop('start after real public update install');
   await waitForHealthyDesktop();
@@ -1668,7 +1668,7 @@ async function readInstalledAppName(installDir: string): Promise<string> {
   ) as InstalledAppPackage;
   if (typeof appPackage.productName === 'string' && appPackage.productName.length > 0) return appPackage.productName;
   if (typeof appPackage.name === 'string' && appPackage.name.length > 0) return appPackage.name;
-  return 'Open Design';
+  return 'GGCART';
 }
 
 function defaultWindowsAppDataRoot(appName: string): string {

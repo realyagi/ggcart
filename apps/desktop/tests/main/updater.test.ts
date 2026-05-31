@@ -99,7 +99,7 @@ async function createUpdaterFixture(options: {
     ? `open-design-${version}-win-x64-setup.exe`
     : `open-design-${version}-mac-arm64.dmg`;
   const artifactPath = `/artifact.${artifactExt}`;
-  const artifactBody = Buffer.from(options.artifactBody ?? "open design updater fixture");
+  const artifactBody = Buffer.from(options.artifactBody ?? "GGCART updater fixture");
   const digest = createHash("sha256").update(artifactBody).digest("hex");
   const artifactRanges: string[] = [];
   let artifactRequests = 0;
@@ -272,7 +272,7 @@ describe("desktop updater", () => {
       expect(checked.paths?.manifestPath).toBe(join(root, "metadata.json"));
       expect(checked.active?.path).toBe(checked.downloadPath);
       expect(relative(await realpath(root), checked.downloadPath ?? "")).not.toMatch(/^\.\./);
-      expect(await readFile(checked.downloadPath ?? "", "utf8")).toBe("open design updater fixture");
+      expect(await readFile(checked.downloadPath ?? "", "utf8")).toBe("GGCART updater fixture");
 
       const restored = await updater.status();
       expect(restored.state).toBe(DESKTOP_UPDATE_STATES.DOWNLOADED);
@@ -307,7 +307,7 @@ describe("desktop updater", () => {
       expect(checked.artifact?.platformKey).toBe("win");
       expect(checked.artifact?.type).toBe("installer");
       expect(checked.downloadPath).toEqual(expect.stringMatching(/\.exe$/));
-      expect(await readFile(checked.downloadPath ?? "", "utf8")).toBe("open design updater fixture");
+      expect(await readFile(checked.downloadPath ?? "", "utf8")).toBe("GGCART updater fixture");
 
       const installed = await updater.installUpdate();
       expect(installed.state).toBe(DESKTOP_UPDATE_STATES.DOWNLOADED);
@@ -322,7 +322,7 @@ describe("desktop updater", () => {
   it("resumes an interrupted artifact download before surfacing an error", async () => {
     const root = makeRoot();
     const fixture = await createUpdaterFixture({
-      artifactBody: "open design updater fixture with retry",
+      artifactBody: "GGCART updater fixture with retry",
       failFirstArtifactWithTerminated: true,
       platform: "win",
     });
@@ -354,7 +354,7 @@ describe("desktop updater", () => {
   it("does not expose raw terminated transport errors when update download retries are exhausted", async () => {
     const root = makeRoot();
     const fixture = await createUpdaterFixture({
-      artifactBody: "open design updater fixture that keeps failing",
+      artifactBody: "GGCART updater fixture that keeps failing",
       failArtifactAttempts: 3,
       platform: "win",
     });

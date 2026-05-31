@@ -7,10 +7,10 @@
   "description": "Spec example plugin for a refreshable live operations artifact with seeded data fallback.",
   "license": "MIT",
   "author": {
-    "name": "Open Design Spec Examples",
-    "url": "https://github.com/nexu-io/open-design"
+    "name": "GGCART Spec Examples",
+    "url": "https://github.com/realyagi"
   },
-  "homepage": "https://github.com/nexu-io/open-design/tree/main/plugins/spec/examples/create-live-artifact-ops",
+  "homepage": "https://github.com/realyagi/tree/main/plugins/spec/examples/create-live-artifact-ops",
   "tags": ["create", "live-artifact", "operations", "dashboard"],
   "compat": {
     "agentSkills": [{ "path": "./SKILL.md" }]

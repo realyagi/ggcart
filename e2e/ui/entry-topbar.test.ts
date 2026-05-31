@@ -8,13 +8,13 @@ const OPEN_SETTINGS_LABEL = /Open settings|打开设置|開啟設定/i;
 test.describe.configure({ timeout: 30_000 });
 
 async function waitForLoadingToClear(page: Page) {
-  await expect(page.getByText('Loading Open Design…')).toHaveCount(0, { timeout: 15_000 });
+  await expect(page.getByText('Loading GGCART…')).toHaveCount(0, { timeout: 15_000 });
 }
 
 async function gotoEntryHome(page: Page) {
   await page.goto('/', { waitUntil: 'domcontentloaded' });
   await waitForLoadingToClear(page);
-  const privacyDialog = page.getByRole('dialog').filter({ hasText: 'Help us improve Open Design' });
+  const privacyDialog = page.getByRole('dialog').filter({ hasText: 'Help us improve GGCART' });
   if (await privacyDialog.isVisible().catch(() => false)) {
     await privacyDialog.getByRole('button', { name: /not now/i }).click();
   }
@@ -107,13 +107,13 @@ test('home topbar shows the new entry chips and links', async ({ page }) => {
 
   const star = page.getByTestId('entry-star-badge');
   await expect(star).toBeVisible();
-  await expect(star).toHaveAttribute('href', 'https://github.com/nexu-io/open-design');
+  await expect(star).toHaveAttribute('href', 'https://github.com/realyagi');
   await expect(star).toContainText('Star');
   await expect(star).toContainText('51.6K');
 
   const discord = page.getByTestId('entry-discord-badge');
   await expect(discord).toBeVisible();
-  await expect(discord).toHaveAttribute('href', 'https://discord.gg/mHAjSMV6gz');
+  await expect(discord).toHaveAttribute('href', 'https://discord.gg/TEY4VCwM4k');
   await expect(discord).toContainText('Join Discord');
 
   await expect(page.getByTestId('inline-model-switcher-chip')).toBeVisible();
@@ -151,9 +151,9 @@ test('home topbar star and discord badges expose the current external-link contr
   await expect(star).toHaveAttribute('rel', /noopener/);
 
   const discord = page.getByTestId('entry-discord-badge');
-  await expect(discord).toHaveAttribute('href', 'https://discord.gg/mHAjSMV6gz');
-  await expect(discord).toHaveAttribute('title', /Join the Open Design Discord/i);
-  await expect(discord).toHaveAttribute('aria-label', /Join the Open Design Discord/i);
+  await expect(discord).toHaveAttribute('href', 'https://discord.gg/TEY4VCwM4k');
+  await expect(discord).toHaveAttribute('title', /Join the GGCART Discord/i);
+  await expect(discord).toHaveAttribute('aria-label', /Join the GGCART Discord/i);
 });
 
 test('home topbar Use everywhere navigates to Integrations with the tab selected', async ({ page }) => {

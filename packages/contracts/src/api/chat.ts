@@ -40,7 +40,7 @@ export interface ChatRequest {
   research?: ResearchOptions;
   context?: RunContextSelection;
   /**
-   * Run-scoped media execution policy. Omitted means current Open Design
+   * Run-scoped media execution policy. Omitted means current GGCART
    * behavior: media generation is enabled and OD may execute its configured
    * local providers.
    */

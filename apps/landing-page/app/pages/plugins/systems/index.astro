@@ -26,7 +26,7 @@ const href = (path: string) => localizedHref(path, locale);
 const systems = await getSystemRecords(locale);
 const categoryTags = await getSystemCategoryIndex(locale);
 
-const title = `${pcopy.tileSystems} · ${systems.length} · Open Design`;
+const title = `${pcopy.tileSystems} · ${systems.length} · GGCART`;
 const description = pcopy.systemsLead;
 
 const jsonLd = {
@@ -41,7 +41,7 @@ const jsonLd = {
 
 <Layout title={title} description={description} active="plugins" jsonLd={jsonLd}>
   <nav class="breadcrumb" aria-label="Breadcrumb">
-    <a href={href('/')}>Open Design</a>
+    <a href={href('/')}>GGCART</a>
     <span>/</span>
     <a href={href('/plugins/')}>{pcopy.hubLabel}</a>
     <span>/</span>

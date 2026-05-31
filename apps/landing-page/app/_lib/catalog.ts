@@ -115,8 +115,8 @@ function listSkillExamples(): Set<string> {
   return out;
 }
 
-const REPO_TREE = 'https://github.com/nexu-io/open-design/tree/main';
-const REPO_BLOB = 'https://github.com/nexu-io/open-design/blob/main';
+const REPO_TREE = 'https://github.com/realyagi/tree/main';
+const REPO_BLOB = 'https://github.com/realyagi/blob/main';
 const SHOULD_CACHE_CATALOG = import.meta.env.PROD;
 
 // ---------------------------------------------------------------------------
@@ -701,7 +701,7 @@ export function shapeDesignTemplate(
     ) ||
     firstParagraph(explicitLocalizedString(data.description, DEFAULT_LOCALE)) ||
     extractFirstProseParagraph(body) ||
-    'Open Design renderable design template.';
+    'GGCART renderable design template.';
   const localizedText = localizeTemplateText({ name, summary, locale });
 
   return {
@@ -748,7 +748,7 @@ export function shapeLiveArtifactTemplate(
     .replace(/\s*[·•]\s*live[\s-]artifact\s+template$/i, '')
     .trim();
 
-  const summary = extractFirstProseParagraph(body) || 'Open Design Live Artifact template.';
+  const summary = extractFirstProseParagraph(body) || 'GGCART Live Artifact template.';
   const localizedText = localizeTemplateText({
     name: localized?.name ?? (cleanH1 || titleizeSlug(slug)),
     summary: localized?.summary ?? summary,

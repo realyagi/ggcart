@@ -1,6 +1,6 @@
 # Translation Guide
 
-> **Quick start for contributors:** This guide helps you add a new language translation to Open Design in ~2 hours instead of ~8 hours. Follow the checklist, avoid common mistakes, and ship your PR with confidence.
+> **Quick start for contributors:** This guide helps you add a new language translation to GGCART in ~2 hours instead of ~8 hours. Follow the checklist, avoid common mistakes, and ship your PR with confidence.
 
 For general contribution flow, see [CONTRIBUTING.md](CONTRIBUTING.md). The "Localization maintenance" section there documents the boundary between translated surfaces and agent-facing source material. This file covers **how** to add and maintain a locale across the surfaces contributors touch most often: UI chrome, root READMEs, core docs, and display metadata.
 
@@ -29,13 +29,13 @@ cp README.md README.it.md
 
 **What to translate:**
 - ✅ All text, headings, descriptions
-- ✅ Alt text: `alt="Open Design banner"`
+- ✅ Alt text: `alt="GGCART banner"`
 - ✅ Link text: `[Quickstart](QUICKSTART.md)` → `[Guida rapida](QUICKSTART.it.md)` (if that file exists; otherwise keep `QUICKSTART.md` target)
 
 **What NOT to translate:**
 - ❌ Code snippets, commands, file paths
 - ❌ URLs, GitHub usernames, repo names
-- ❌ Brand names: "Open Design", "Claude Code"
+- ❌ Brand names: "GGCART", "Claude Code"
 - ❌ Technical terms: CLI, API, BYOK, daemon
 
 ### Step 3: Update ALL Language Switchers (Critical!)
@@ -104,7 +104,7 @@ pnpm i18n:check
 
 ## 📋 Supported Languages
 
-Open Design currently supports **19 languages** across different surfaces:
+GGCART currently supports **19 languages** across different surfaces:
 
 | Language             | Code    | README | UI Dict | Core Docs | Status |
 | -------------------- | ------- | ------ | ------- | --------- | ------ |
@@ -263,7 +263,7 @@ The `LOCALES` array in [`apps/web/src/i18n/types.ts`](apps/web/src/i18n/types.ts
 
 **What to translate:**
 - ✅ All prose text, headings, descriptions
-- ✅ Alt text in images: `alt="Open Design banner"` → `alt="Banner di Open Design"`
+- ✅ Alt text in images: `alt="GGCART banner"` → `alt="Banner di GGCART"`
 - ✅ Badge labels where appropriate: `discord-join` → `discord-unisciti`
 - ✅ Code comments in examples (if instructional)
 - ✅ Link text: `[Quickstart](QUICKSTART.md)` → `[Guida rapida](QUICKSTART.it.md)` (if that file exists; otherwise keep `QUICKSTART.md` target)
@@ -272,14 +272,14 @@ The `LOCALES` array in [`apps/web/src/i18n/types.ts`](apps/web/src/i18n/types.ts
 - ❌ Code snippets (commands, file paths, variable names)
 - ❌ URLs and domain names
 - ❌ GitHub usernames and repository names
-- ❌ Brand names: "Open Design", "Claude Code", "Anthropic", "Vercel"
+- ❌ Brand names: "GGCART", "Claude Code", "Anthropic", "Vercel"
 - ❌ Technical terms with no standard translation: CLI, API, SDK, BYOK, daemon, sidecar, monorepo, artifact, iframe
 - ❌ Command output (keep terminal output in English as it appears in actual software)
 
 **Terminology guidelines:**
 - Use the English term with a brief explanation in parentheses on first use if no standard translation exists:
   ```
-  Open Design è un'alternativa open-source (codice aperto) a Claude Design.
+  GGCART è un'alternativa open-source (codice aperto) a Claude Design.
   ```
 - For regional variants (zh-CN vs zh-TW, pt-BR vs pt-PT), choose the most widely understood variant for your target audience
 - See [Regional terminology](#regional-terminology) section for specific glossaries
@@ -316,7 +316,7 @@ Some badges in the README can be localized by changing the badge URL:
 Translations follow the conventions of the target region's tech writing community. Maintainers trust contributors to make idiomatic choices and will not gate-keep on style.
 
 **Technical terms to keep in English:**
-- Open Design, Claude Code, Claude Design
+- GGCART, Claude Code, Claude Design
 - Skills, Design Systems
 - BYOK (Bring Your Own Key)
 - CLI, API, SDK
@@ -347,7 +347,7 @@ runtime nouns that are clearer in English:
 
 | English source | French usage |
 | -------------- | ------------ |
-| Open Design | Open Design |
+| GGCART | GGCART |
 | Claude Code, Codex, Cursor, Gemini, OpenCode | Claude Code, Codex, Cursor, Gemini, OpenCode |
 | CLI, API, SDK, MCP, HTTP, REST, SSE, JSONL | CLI, API, SDK, MCP, HTTP, REST, SSE, JSONL |
 | BYOK | BYOK |
@@ -401,7 +401,7 @@ when a natural French equivalent exists:
 
 #### Context-Sensitive Choices
 
-- `Skill` stays `Skill` when it names the Open Design/Claude skill format.
+- `Skill` stays `Skill` when it names the GGCART/Claude skill format.
   Translate only generic prose such as "ability" or "capability" as
   `capacité`.
 - `Design System` may stay `Design System` when referring to the product
@@ -416,7 +416,7 @@ when a natural French equivalent exists:
 
 ### zh-CN ↔ zh-TW Glossary
 
-When converting between Simplified and Traditional Chinese, prefer Taiwan-specific phrasing in zh-TW rather than character-only conversion. This list grew out of [PR #194](https://github.com/nexu-io/open-design/pull/194) and is meant as a starting point, not a rulebook.
+When converting between Simplified and Traditional Chinese, prefer Taiwan-specific phrasing in zh-TW rather than character-only conversion. This list grew out of [PR #194](https://github.com/realyagi/pull/194) and is meant as a starting point, not a rulebook.
 
 **Tooling:** [OpenCC](https://github.com/BYVoid/OpenCC) with `s2twp.json` handles most core terms automatically. The idiomatic table below is where human review pays off.
 
@@ -501,7 +501,7 @@ If a contributor wants neutral or Latin American Spanish, propose a separate loc
 
 **Example:**
 ```markdown
-Open Design هو البديل مفتوح المصدر لـ Claude Design
+GGCART هو البديل مفتوح المصدر لـ Claude Design
 ```
 
 ### Other Languages
@@ -590,7 +590,7 @@ feat(i18n): add [Language] translation
 
 ```markdown
 ## Summary
-Adds [Language] translation for Open Design documentation.
+Adds [Language] translation for GGCART documentation.
 
 ## Translation Scope
 - [x] README.[lang].md
@@ -771,7 +771,7 @@ Web server running at http://localhost:17573
 **A:** Use the English term with a brief explanation in parentheses on first use:
 
 ```markdown
-Open Design è un'alternativa open-source (codice aperto) a Claude Design.
+GGCART è un'alternativa open-source (codice aperto) a Claude Design.
 ```
 
 After the first use, you can use just the English term.
@@ -784,7 +784,7 @@ After the first use, you can use just the English term.
 
 ```markdown
 <!-- README: Arabic text flows RTL automatically -->
-Open Design هو البديل مفتوح المصدر لـ Claude Design
+GGCART هو البديل مفتوح المصدر لـ Claude Design
 
 <!-- Code blocks stay LTR -->
 ```bash
@@ -850,8 +850,8 @@ If yes to all, it's good enough!
 
 ## 🆘 Getting Help
 
-- **Questions?** Open a [GitHub Discussion](https://github.com/nexu-io/open-design/discussions)
-- **Found an issue?** Open a [GitHub Issue](https://github.com/nexu-io/open-design/issues)
+- **Questions?** Open a [GitHub Discussion](https://github.com/realyagi/discussions)
+- **Found an issue?** Open a [GitHub Issue](https://github.com/realyagi/issues)
 - **Want to chat?** Join our [Discord](https://discord.gg/qhbcCH8Am4)
 - **Need a review?** Tag `@nexu-io/maintainers` in your PR
 
@@ -865,7 +865,7 @@ Genuinely undecided — flagged so contributors know they're live design discuss
 - **README freshness signal.** A small badge or front-matter timestamp on each `README.<code>.md` could help readers gauge how current a translation is.
 - **Native-speaker review window.** Whether `~7 days` is too short for smaller language communities — adjust if real data shows otherwise.
 
-If you have an opinion on any of the above, open an issue or comment on [#195](https://github.com/nexu-io/open-design/issues/195).
+If you have an opinion on any of the above, open an issue or comment on [#195](https://github.com/realyagi/issues/195).
 
 ---
 
@@ -874,7 +874,7 @@ If you have an opinion on any of the above, open an issue or comment on [#195](h
 These items are **decided to defer** — the team has agreed not to act on them now, with rough triggers for revisiting:
 
 - **Translation memory tooling** (Crowdin / Weblate / Lingui). Re-evaluate once the project hits ~12-15 active locales **or** when contributors start visibly duplicating effort across PRs.
-- **README template-driven generation** (e.g. [NRG](https://github.com/nanolaba/readme-generator), custom `.src.md` build scripts, All Contributors-style tooling). Re-evaluate once the project hits ≥15 locales **or** README structural edits become more frequent than monthly. Discussion in [#195](https://github.com/nexu-io/open-design/issues/195): template-driven generation solves the "update line 27 in 10 README variants" brittleness, but forces a shared structure that today's locale variants intentionally diverge from (e.g. `README.zh-TW.md`'s "上手體驗" section, the pt-BR / pt-PT precedent for content-level — not just translation-level — differences). Worth revisiting once locale voice is more settled or the manual-update cost grows.
+- **README template-driven generation** (e.g. [NRG](https://github.com/nanolaba/readme-generator), custom `.src.md` build scripts, All Contributors-style tooling). Re-evaluate once the project hits ≥15 locales **or** README structural edits become more frequent than monthly. Discussion in [#195](https://github.com/realyagi/issues/195): template-driven generation solves the "update line 27 in 10 README variants" brittleness, but forces a shared structure that today's locale variants intentionally diverge from (e.g. `README.zh-TW.md`'s "上手體驗" section, the pt-BR / pt-PT precedent for content-level — not just translation-level — differences). Worth revisiting once locale voice is more settled or the manual-update cost grows.
 
 ---
 
@@ -882,11 +882,11 @@ These items are **decided to defer** — the team has agreed not to act on them 
 
 Thank you to all our translation contributors! 🌍
 
-Every translation makes Open Design accessible to more developers worldwide.
+Every translation makes GGCART accessible to more developers worldwide.
 
 **Current contributors:**
-- See [Contributors](https://github.com/nexu-io/open-design/graphs/contributors) for the full list
+- See [Contributors](https://github.com/realyagi/graphs/contributors) for the full list
 
 ---
 
-**Ready to contribute?** Pick a language, follow the [Quick Start](#-quick-start-adding-your-language-in-5-steps), and submit your PR. We can't wait to see Open Design in your language! 🚀
+**Ready to contribute?** Pick a language, follow the [Quick Start](#-quick-start-adding-your-language-in-5-steps), and submit your PR. We can't wait to see GGCART in your language! 🚀

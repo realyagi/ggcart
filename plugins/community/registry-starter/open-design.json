@@ -7,12 +7,12 @@
   "description": "A minimal community plugin that exercises the default registry source and install provenance path.",
   "license": "MIT",
   "author": {
-    "name": "Open Design Community",
+    "name": "GGCART Community",
     "url": "https://open-design.ai/marketplace/community"
   },
-  "homepage": "https://github.com/nexu-io/open-design/tree/main/plugins/community/registry-starter",
+  "homepage": "https://github.com/realyagi/tree/main/plugins/community/registry-starter",
   "plugin": {
-    "repo": "https://github.com/nexu-io/open-design/tree/main/plugins/community/registry-starter"
+    "repo": "https://github.com/realyagi/tree/main/plugins/community/registry-starter"
   },
   "tags": [
     "community",
@@ -25,8 +25,8 @@
     "mode": "prototype",
     "useCase": {
       "query": {
-        "en": "Create a compact status card that explains how a community Open Design plugin flows from Available to Installed.",
-        "zh-CN": "创建一个紧凑状态卡片，说明社区 Open Design 插件如何从 Available 安装到 Installed。"
+        "en": "Create a compact status card that explains how a community GGCART plugin flows from Available to Installed.",
+        "zh-CN": "创建一个紧凑状态卡片，说明社区 GGCART 插件如何从 Available 安装到 Installed。"
       }
     },
     "capabilities": [

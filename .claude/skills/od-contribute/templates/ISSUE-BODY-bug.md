@@ -10,7 +10,7 @@
 
 {{EXPECTED}}
 
-### Open Design version
+### GGCART version
 
 {{OD_VERSION}}
 

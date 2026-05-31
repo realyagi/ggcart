@@ -313,7 +313,7 @@ for how to authenticate against your trace store, filter by skill /
 agent / outcome, and anonymize the result. Output is one
 `<trace-id>.jsonl` file per recording.
 
-[harvester]: https://github.com/nexu-io/agent-pr-explore
+[harvester]: https://github.com/realyagi/agent-pr-explore
 
 ### Step 2 — one-shot upload + manifest update
 

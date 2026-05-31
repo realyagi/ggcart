@@ -108,7 +108,7 @@ export type PublicPluginEntry = {
   searchText: string;
 };
 
-const REPO = 'https://github.com/nexu-io/open-design';
+const REPO = 'https://github.com/realyagi';
 const RAW_REPO = 'https://raw.githubusercontent.com/nexu-io/open-design/main';
 const findRepoRoot = () => {
   const candidates = [
@@ -396,7 +396,7 @@ const entryFromMarketplace = (
     explicitLocalizedString(
       rawEntry.description as Parameters<typeof explicitLocalizedString>[0],
       locale,
-    ) ?? 'Agent-native Open Design workflow packaged as a portable plugin.';
+    ) ?? 'Agent-native GGCART workflow packaged as a portable plugin.';
   const localized = localizePluginText({
     id,
     title: rawTitle,
@@ -545,7 +545,7 @@ const officialEntryFromManifest = (
     explicitLocalizedString(
       manifest?.description as Parameters<typeof explicitLocalizedString>[0],
       locale,
-    ) ?? 'First-party Open Design workflow packaged as a portable plugin.';
+    ) ?? 'First-party GGCART workflow packaged as a portable plugin.';
   const localized = localizePluginText({
     id,
     title: rawTitle,

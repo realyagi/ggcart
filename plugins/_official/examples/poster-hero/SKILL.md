@@ -20,7 +20,7 @@ od:
   surface: web
   platform: desktop
   scenario: marketing
-  upstream: "https://github.com/nexu-io/html-anything"
+  upstream: "https://github.com/realyagi/html-anything"
   preview:
     type: html
     entry: index.html

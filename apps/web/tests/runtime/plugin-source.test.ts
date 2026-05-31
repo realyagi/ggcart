@@ -129,18 +129,18 @@ describe('derivePluginSourceLinks · url + local + bundled sources', () => {
     expect(out.sourceKindLabel).toBe('Local');
   });
 
-  it('routes bundled official sources to the Open Design repo', () => {
+  it('routes bundled official sources to the GGCART repo', () => {
     const out = derivePluginSourceLinks(
       makeRecord({
         sourceKind: 'bundled',
         source:     'plugins/_official/scenarios/od-code-migration',
       }),
     );
-    expect(out.sourceUrl).toBe('https://github.com/nexu-io/open-design');
+    expect(out.sourceUrl).toBe('https://github.com/realyagi');
     expect(out.sourceKindLabel).toBe('Official');
     expect(out.sourceLabel).toBe('nexu-io/open-design');
-    expect(out.authorProfileUrl).toBe('https://github.com/nexu-io/open-design');
-    expect(out.homepageUrl).toBe('https://github.com/nexu-io/open-design');
+    expect(out.authorProfileUrl).toBe('https://github.com/realyagi');
+    expect(out.homepageUrl).toBe('https://github.com/realyagi');
   });
 });
 
@@ -151,13 +151,13 @@ describe('derivePluginSourceLinks · author + contribute', () => {
         manifest: {
           name:    'p',
           version: '1.0.0',
-          author:  { name: 'Open Design', url: 'https://github.com/nexu-io' },
+          author:  { name: 'GGCART', url: 'https://github.com/realyagi' },
         } as InstalledPluginRecord['manifest'],
       }),
     );
-    expect(out.authorName).toBe('Open Design');
-    expect(out.authorProfileUrl).toBe('https://github.com/nexu-io');
-    expect(out.authorAvatarUrl).toBe('https://github.com/nexu-io.png?size=80');
+    expect(out.authorName).toBe('GGCART');
+    expect(out.authorProfileUrl).toBe('https://github.com/realyagi');
+    expect(out.authorAvatarUrl).toBe('https://github.com/realyagi.png?size=80');
   });
 
   it('extracts github avatar from a repo URL by using the owner', () => {
@@ -195,13 +195,13 @@ describe('derivePluginSourceLinks · author + contribute', () => {
         manifest: {
           name:    'p',
           version: '1.0.0',
-          homepage: 'https://github.com/nexu-io/open-design',
+          homepage: 'https://github.com/realyagi',
         } as InstalledPluginRecord['manifest'],
       }),
     );
-    expect(out.contributeUrl).toBe('https://github.com/nexu-io/open-design/issues/new');
+    expect(out.contributeUrl).toBe('https://github.com/realyagi/issues/new');
     expect(out.contributeOnGithub).toBe(true);
-    expect(out.homepageUrl).toBe('https://github.com/nexu-io/open-design');
+    expect(out.homepageUrl).toBe('https://github.com/realyagi');
   });
 
   it('drops malformed homepage values', () => {
@@ -229,7 +229,7 @@ describe('derivePluginSourceLinks · author + contribute', () => {
 
 describe('authorInitials', () => {
   it('builds two-letter monograms', () => {
-    expect(authorInitials('Open Design')).toBe('OD');
+    expect(authorInitials('GGCART')).toBe('OD');
     expect(authorInitials('jane')).toBe('J');
     expect(authorInitials('Long Multi Word Name')).toBe('LM');
   });

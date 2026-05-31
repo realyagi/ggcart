@@ -65,15 +65,15 @@ const localizedBodyHtml = explicitLocalizedString(
   localizedPostI18n?.bodyHtml as Parameters<typeof explicitLocalizedString>[0],
   locale,
 ) ?? fallbackPost.bodyHtml;
-const DISCORD = 'https://discord.gg/9ptkbbqRu';
-const sourceUrl = `https://github.com/nexu-io/open-design/blob/main/apps/landing-page/app/content/blog/${post.id}.md`;
+const DISCORD = 'https://discord.gg/TEY4VCwM4k';
+const sourceUrl = `https://github.com/realyagi/blob/main/apps/landing-page/app/content/blog/${post.id}.md`;
 const category = post.data.category.toLowerCase();
 const bottomCta =
   category.includes('announcement') || category.includes('product')
     ? {
         title: ui.blog.cta.downloadTitle,
         body: ui.blog.cta.downloadBody,
-        href: 'https://github.com/nexu-io/open-design/releases',
+        href: 'https://github.com/realyagi/releases',
         label: ui.blog.cta.downloadLabel,
         external: true,
       }
@@ -88,7 +88,7 @@ const bottomCta =
       : {
           title: ui.blog.cta.repoTitle,
           body: ui.blog.cta.repoBody,
-          href: 'https://github.com/nexu-io/open-design',
+          href: 'https://github.com/realyagi',
           label: ui.blog.cta.repoLabel,
           external: true,
         };
@@ -101,13 +101,13 @@ const postUrl = new URL(Astro.url.pathname, Astro.site ?? 'https://open-design.a
 
 // BreadcrumbList for the blog post. SeoHead already emits the Article
 // JSON-LD via `kind='article'`; the breadcrumb here adds the trail
-// (Open Design → Blog → <post title>) so Google can render the post
+// (GGCART → Blog → <post title>) so Google can render the post
 // with breadcrumb-style URLs in the SERP.
 const breadcrumbJsonLd = {
   '@context': 'https://schema.org',
   '@type': 'BreadcrumbList',
   itemListElement: [
-    { '@type': 'ListItem', position: 1, name: 'Open Design', item: origin },
+    { '@type': 'ListItem', position: 1, name: 'GGCART', item: origin },
     { '@type': 'ListItem', position: 2, name: 'Blog', item: new URL('/blog/', origin).toString() },
     { '@type': 'ListItem', position: 3, name: localizedPostField('title'), item: postUrl },
   ],

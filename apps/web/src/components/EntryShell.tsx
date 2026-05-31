@@ -583,9 +583,9 @@ export function EntryShell({
               <GithubStarBadge />
               <a
                 className="entry-discord-badge"
-                href="https://discord.gg/mHAjSMV6gz"
-                aria-label="Join the Open Design Discord"
-                title="Join the Open Design Discord"
+                href="https://discord.gg/qZ8SMHYGP8"
+                aria-label="Join the GGCART Discord"
+                title="Join the GGCART Discord"
                 data-testid="entry-discord-badge"
               >
                 <Icon name="discord" size={14} className="entry-discord-badge__icon" />

@@ -22,7 +22,7 @@
  * fallback list stays visible — the section never goes empty.
  */
 
-const REPO = 'https://github.com/nexu-io/open-design';
+const REPO = 'https://github.com/realyagi';
 const REPO_CONTRIBUTORS_PAGE = `${REPO}/graphs/contributors`;
 
 const ext = {
@@ -64,7 +64,7 @@ const FALLBACK: ReadonlyArray<Contributor> = [
     role: 'codesign',
     href: 'https://github.com/OpenCoworkAI',
   },
-  { handle: 'nexu-io', role: 'studio', href: 'https://github.com/nexu-io' },
+  { handle: 'nexu-io', role: 'studio', href: 'https://github.com/realyagi' },
   TRAILING_CTA,
 ];
 

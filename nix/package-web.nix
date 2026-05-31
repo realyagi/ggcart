@@ -79,8 +79,8 @@ in
     };
 
     meta = with lib; {
-      description = "Open Design — Next.js static SPA (apps/web)";
-      homepage = "https://github.com/nexu-io/open-design";
+      description = "GGCART — Next.js static SPA (apps/web)";
+      homepage = "https://github.com/realyagi";
       license = licenses.asl20;
       platforms = platforms.linux ++ platforms.darwin;
     };

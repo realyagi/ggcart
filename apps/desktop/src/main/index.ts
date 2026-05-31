@@ -238,9 +238,9 @@ function installDesktopMenu(
         label: "Help",
         submenu: [
           {
-            label: "Open Design",
+            label: "GGCART",
             click() {
-              void shell.openExternal("https://github.com/nexu-io/open-design");
+              void shell.openExternal("https://github.com/realyagi");
             },
           },
           { type: "separator" },

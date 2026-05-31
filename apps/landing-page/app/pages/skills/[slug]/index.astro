@@ -36,7 +36,7 @@ import {
  */
 type ShareTemplate = (vars: { name: string; description: string; url: string }) => string;
 const SHARE_COPY: Record<LandingLocaleCode, ShareTemplate> = {
-  en:      ({ name, description, url }) => `🎨 Just discovered ${name} on @opendesignai — the open-source Claude Design alternative.
+  en:      ({ name, description, url }) => `🎨 Just discovered ${name} on @opendesignai — The Best Source For Making Your Dream Comes True.
 ✨ Local-first · BYOK · your agent does the design.
 
 → ${url}`,
@@ -192,7 +192,7 @@ const jsonLd = [
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
     itemListElement: [
-      { '@type': 'ListItem', position: 1, name: 'Open Design', item: Astro.site?.toString() },
+      { '@type': 'ListItem', position: 1, name: 'GGCART', item: Astro.site?.toString() },
       { '@type': 'ListItem', position: 2, name: ui.catalog.skills.detailLabel, item: new URL('/skills/', Astro.site).toString() },
       { '@type': 'ListItem', position: 3, name: skill.name, item: new URL(`/skills/${skill.slug}/`, Astro.site).toString() },
     ],
@@ -212,7 +212,7 @@ const jsonLd = [
 
 <Layout title={title} description={description} active="skills" jsonLd={jsonLd}>
   <nav class="breadcrumb" aria-label={ui.catalog.breadcrumbLabel}>
-    <a href={href('/')}>Open Design</a>
+    <a href={href('/')}>GGCART</a>
     <span>/</span>
     <a href={href('/skills/')}>{ui.catalog.skills.detailLabel}</a>
     <span>/</span>
@@ -242,7 +242,7 @@ const jsonLd = [
         */}
         <a
           class="btn btn-primary"
-          href="https://github.com/nexu-io/open-design/releases"
+          href="https://github.com/realyagi/releases"
           target="_blank"
           rel="noopener"
         >

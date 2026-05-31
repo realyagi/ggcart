@@ -24,7 +24,7 @@ od:
   surface: web
   scenario: design
   featured: 0.17
-  upstream: "https://github.com/nexu-io/html-anything"
+  upstream: "https://github.com/realyagi/html-anything"
   preview:
     type: html
     entry: index.html

@@ -1,6 +1,6 @@
 # Neutral Modern Usage
 
-Auto-generated package guide for Open Design agents and reviewers.
+Auto-generated package guide for GGCART agents and reviewers.
 
 ## Read Order
 

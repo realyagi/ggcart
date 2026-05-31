@@ -4,7 +4,7 @@
   "name": "open-design-community",
   "version": "0.1.1",
   "owner": {
-    "name": "Open Design Community",
+    "name": "GGCART Community",
     "url": "https://open-design.ai/marketplace/community"
   },
   "metadata": {
@@ -20,9 +20,9 @@
       "publisher": {
         "id": "open-design-community",
         "github": "nexu-io",
-        "url": "https://github.com/nexu-io/open-design"
+        "url": "https://github.com/realyagi"
       },
-      "homepage": "https://github.com/nexu-io/open-design/tree/main/plugins/community/registry-starter",
+      "homepage": "https://github.com/realyagi/tree/main/plugins/community/registry-starter",
       "license": "MIT",
       "capabilitiesSummary": [
         "prompt:inject"
@@ -42,9 +42,9 @@
       "publisher": {
         "id": "open-design-community",
         "github": "nexu-io",
-        "url": "https://github.com/nexu-io/open-design"
+        "url": "https://github.com/realyagi"
       },
-      "homepage": "https://github.com/nexu-io/open-design/tree/main/plugins/community/import-smoke-test",
+      "homepage": "https://github.com/realyagi/tree/main/plugins/community/import-smoke-test",
       "license": "MIT",
       "capabilitiesSummary": [
         "prompt:inject"
