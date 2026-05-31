@@ -71,7 +71,7 @@ export function EntryNavRail({ view, onViewChange, onNewProject }: Props) {
           data-testid="entry-nav-logo"
         >
           <img
-            src="/app-icon.svg"
+            src="https://i.postimg.cc/tJ7Z40Mp/Picsart-25-11-30-10-27-08-069.jpg"
             alt=""
             className="entry-nav-rail__logo-img"
             draggable={false}

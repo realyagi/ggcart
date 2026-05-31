@@ -8,8 +8,8 @@ import '../src/styles/home/index.css';
 export const metadata: Metadata = {
   title: 'GGCART',
   icons: {
-    icon: '/app-icon.png',
-    apple: '/app-icon.png',
+    icon: 'https://i.postimg.cc/tJ7Z40Mp/Picsart-25-11-30-10-27-08-069.jpg',
+    apple: 'https://i.postimg.cc/tJ7Z40Mp/Picsart-25-11-30-10-27-08-069.jpg',
   },
 };
 

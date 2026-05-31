@@ -637,7 +637,7 @@ export const HomeHero = forwardRef<HTMLTextAreaElement, Props>(function HomeHero
     <section className="home-hero" data-testid="home-hero">
       <div className="home-hero__brand" aria-hidden>
         <span className="home-hero__brand-mark">
-          <img src="/app-icon.svg" alt="" draggable={false} />
+          <img src="https://i.postimg.cc/tJ7Z40Mp/Picsart-25-11-30-10-27-08-069.jpg" alt="" draggable={false} />
         </span>
         <span className="home-hero__brand-name">GGCART</span>
       </div>
